@@ -1,0 +1,10 @@
+मोबाइल से APK बनाने के लिए:
+1. ZIP को डाउनलोड करके Extract करें।
+2. github.com पर अकाउंट बनाएं/लॉगिन करें।
+3. New repository बनाएं, नाम ROXY रखें और Public चुनें।
+4. Extract किए गए प्रोजेक्ट की सभी फाइलें (छिपा हुआ .github फ़ोल्डर भी) repository में upload करें।
+5. Actions टैब खोलें। “Build ROXY APK” workflow चुनें और “Run workflow” दबाएं।
+6. Build पूरा होने पर workflow run खोलें। नीचे Artifacts में ROXY-debug-APK डाउनलोड करें।
+7. ZIP artifact को Extract करें। app-debug.apk पर टैप करके इंस्टॉल करें।
+
+यह debug APK है। यह शुरुआती UI prototype है; ऑनलाइन login, असली uploads, chat और server अभी शामिल नहीं हैं।
